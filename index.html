@@ -86,7 +86,7 @@ document.querySelectorAll('#langs button').forEach((b, i) => { b.style.cssText =
 <div class="step"><h3><i>1</i>Download</h3><p>The file is about 150 MB and lands in your Downloads folder.</p><a class="btn" href="https://github.com/hossainsufian/spark-ai/releases/latest/download/spark-ai-x86_64.pkg.tar.zst">Download for Arch Linux</a></div>
 <div class="step"><h3><i>2</i>Install</h3><p>Open a terminal and run this. It asks for your password and brings in what Spark needs.</p><pre>sudo pacman -U ~/Downloads/spark-ai-x86_64.pkg.tar.zst</pre></div>
 <div class="step"><h3><i>3</i>Add the extras (recommended)</h3><p>For gesture control, window actions, screen viewing, volume, notifications and ESP32/Arduino boards.</p><pre>sudo pacman -S --needed espeak-ng poppler python-gobject wl-clipboard xdg-desktop-portal-kde qt6-tools spectacle wireplumber libnotify arduino-cli</pre></div>
-<div class="step"><h3><i>4</i>Open Spark and add your key</h3><p>Find <b>Spark</b> in the app menu. Get a free key at <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a> and paste it in the welcome box (or later in Settings).</p></div>
+<div class="step"><h3><i>4</i>Open Spark and add your key</h3><p>Find <b>Spark</b> in the app menu. Get a free key at <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a> and paste it in the welcome box (or later in Settings). Spark also asks what to call you, so it always uses your own name.</p></div>
 <h3>If you need it</h3>
 <p>Phone as camera or phone remote, with a firewall (ufw) on. Change the address range to match your Wi-Fi:</p>
 <pre>sudo ufw allow from 192.168.1.0/24 to any port 8765 proto tcp</pre>
